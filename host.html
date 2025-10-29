@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Host a Meal - Shabbat NYC</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🕯️ Shabbat NYC</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Discover Events</a></li>
+                <li><a href="host.html" class="active">Host a Meal</a></li>
+                <li><a href="index.html#about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Host Header -->
+    <section class="host-header">
+        <div class="container">
+            <h1>Become a Shabbat Host</h1>
+            <p>Open your home and share the warmth of Shabbat with the community</p>
+        </div>
+    </section>
+
+    <!-- Notice Banner -->
+    <div class="notice-banner">
+        <p>🌟 This is a prototype. Hosting submissions will be reviewed and matched in future versions.</p>
+    </div>
+
+    <!-- Host Form -->
+    <section class="host-section">
+        <div class="container">
+            <div class="form-container">
+                <form id="host-form" class="host-form">
+                    <div class="form-group">
+                        <label for="name">Your Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="neighborhood">Neighborhood *</label>
+                        <select id="neighborhood" name="neighborhood" required>
+                            <option value="">Select your neighborhood</option>
+                            <option value="Upper East Side">Upper East Side</option>
+                            <option value="Upper West Side">Upper West Side</option>
+                            <option value="Chelsea">Chelsea</option>
+                            <option value="Greenwich Village">Greenwich Village</option>
+                            <option value="East Village">East Village</option>
+                            <option value="Brooklyn Heights">Brooklyn Heights</option>
+                            <option value="Williamsburg">Williamsburg</option>
+                            <option value="Park Slope">Park Slope</option>
+                            <option value="Astoria">Astoria</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="shabbat-date">Shabbat Date *</label>
+                        <input type="date" id="shabbat-date" name="shabbat-date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guest-count">Number of Guests You Can Host *</label>
+                        <select id="guest-count" name="guest-count" required>
+                            <option value="">Select number of guests</option>
+                            <option value="1">1 guest</option>
+                            <option value="2">2 guests</option>
+                            <option value="3">3 guests</option>
+                            <option value="4">4 guests</option>
+                            <option value="5">5 or more guests</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Special Notes</label>
+                        <textarea id="notes" name="notes" rows="4" placeholder="Tell potential guests about your meal, dietary accommodations, vibe, etc."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="verify" name="verify" required>
+                            <span>I understand this is a prototype and actual matching will be available in future versions *</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit">Submit Hosting Request</button>
+                </form>
+
+                <!-- Success Message (hidden by default) -->
+                <div id="success-message" class="success-message" style="display: none;">
+                    <h3>✅ Thank You!</h3>
+                    <p>Your hosting request has been submitted. In future versions, you'll be matched with guests and can earn Mitzvah Points for your hospitality.</p>
+                    <a href="index.html" class="btn btn-secondary">Return Home</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Shabbat NYC. Building community, one Shabbat at a time.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="host.js"></script>
+</body>
+</html>
