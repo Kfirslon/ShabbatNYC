@@ -26,8 +26,7 @@ Shabbat NYC is a web platform designed to ensure no one spends Shabbat alone in 
 
 ## Live Demo
 
-🔗 **Deployed Site**: [Vercel Link - Coming Soon](#)
-(Note: Update with your Vercel deployment link)
+🔗 **Deployed Site**: [https://shabbat-nyc.vercel.app](https://shabbat-nyc.vercel.app)
 
 ## Project Documentation
 
