@@ -1,4 +1,4 @@
-# 🕯️ Shabbat NYC
+# Shabbat NYC
 
 **A community-driven platform connecting Jews and Israelis across New York City for Shabbat meals, accommodations, and events.**
 
